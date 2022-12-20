@@ -1,0 +1,19 @@
+
+html,
+body
+{
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    
+} 
+ 
+
+#cubeCanvas
+{
+    width: 100vh !important;
+    height: 100vh !important;
+    position: absolute;
+    top:0;
+    left: calc(50% - 50vh);
+}
